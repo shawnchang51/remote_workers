@@ -1,0 +1,8 @@
+# Pull-Based Worker System Dependencies
+# Install with: pip install -r requirements.txt
+
+# SSH/SFTP client (pure Python, no admin required)
+paramiko>=3.0.0
+
+# Optional: for improved key handling
+cryptography>=41.0.0

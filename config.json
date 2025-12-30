@@ -1,0 +1,14 @@
+{
+    "ssh": {
+        "host": "your-vps-hostname.example.com",
+        "port": 22,
+        "username": "worker",
+        "key_path": "C:/Users/YOUR_USERNAME/.ssh/id_ed25519"
+    },
+    "vps_base_path": "/srv/workers",
+    "workspace_dir": "workspace",
+    "log_dir": "logs",
+    "poll_interval_seconds": 5,
+    "heartbeat_interval_seconds": 30,
+    "error_backoff_seconds": 10
+}

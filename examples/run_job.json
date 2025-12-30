@@ -1,0 +1,27 @@
+{
+    "job_id": "run-20241230-143052-abc123",
+    "type": "run",
+    "target_worker": "w1",
+    "created_at": "2024-12-30T14:30:52Z",
+    "timeout_seconds": 7200,
+    "priority": 50,
+    "params": {
+        "script": "experiments/train_model.py",
+        "args": ["--epochs", "100", "--batch-size", "32", "--lr", "0.001"],
+        "env": {
+            "CUDA_VISIBLE_DEVICES": "0",
+            "PYTHONUNBUFFERED": "1"
+        },
+        "working_dir": "",
+        "collect_artifacts": [
+            "outputs/*.pt",
+            "outputs/*.json",
+            "logs/*.log"
+        ]
+    },
+    "metadata": {
+        "requester": "researcher@example.com",
+        "project": "model-training",
+        "tags": ["training", "baseline", "v1"]
+    }
+}
